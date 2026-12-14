@@ -72,7 +72,7 @@ The specific GEO-TREES acquisition standards:
 
 -   Within the ROI, the local density of 1st returns should exceed the threshold for 95% of pixels.
 -   Within the ROI, the local density of 1st returns should be ≥ 4 pulses per m<sup>2</sup> for 100% of pixels.
-
+<!-- 
 ## Problem scenarios
 
 
@@ -85,4 +85,4 @@ The specific GEO-TREES acquisition standards:
 
 ![Example plot showing a coverage gap at canopy height between two flightlines, despite 15% planned ground overlap](docs/images/example_insufficient_overlap.png)
 
-
+-->
